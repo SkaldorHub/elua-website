@@ -70,16 +70,34 @@
           </thead>
           <tbody>
             <tr tokens="gig-row">
-              <td tokens="gig-cell gig-event">Weihnachtsmarkt am Gendarmenmarkt<span tokens="gig-note">Zur Eröffnung des Marktes</span></td>
+              <td tokens="gig-cell gig-event">Weihnachtsmarkt am Gendarmenmarkt</td>
               <td tokens="gig-cell gig-place">Gendarmenmarkt, Berlin</td>
               <td tokens="gig-cell gig-date">Mo, 30.11.2026</td>
               <td tokens="gig-cell gig-time">17.30 Uhr</td>
             </tr>
             <tr tokens="gig-row">
+              <td tokens="gig-cell gig-event">Winter- und Weihnachtsmarkt am Tempelhofer Feld</td>
+              <td tokens="gig-cell gig-place">Tempelhofer Feld, Berlin</td>
+              <td tokens="gig-cell gig-date">Sa, 05.12.2026</td>
+              <td tokens="gig-cell gig-time">19.00 Uhr</td>
+            </tr>
+            <tr tokens="gig-row">
               <td tokens="gig-cell gig-event">Weihnachtsmarkt am Gendarmenmarkt</td>
               <td tokens="gig-cell gig-place">Gendarmenmarkt, Berlin</td>
               <td tokens="gig-cell gig-date">Mo, 07.12.2026</td>
-              <td tokens="gig-cell gig-time">16.30 Uhr</td>
+              <td tokens="gig-cell gig-time">17.00 Uhr</td>
+            </tr>
+            <tr tokens="gig-row">
+              <td tokens="gig-cell gig-event">Winter- und Weihnachtsmarkt am Tempelhofer Feld</td>
+              <td tokens="gig-cell gig-place">Tempelhofer Feld, Berlin</td>
+              <td tokens="gig-cell gig-date">Sa, 12.12.2026</td>
+              <td tokens="gig-cell gig-time">17.00 Uhr</td>
+            </tr>
+            <tr tokens="gig-row">
+              <td tokens="gig-cell gig-event">Singender Weihnachtsmarkt</td>
+              <td tokens="gig-cell gig-place">Malzfabrik, Bessemer Str. 2–14, 12103 Berlin</td>
+              <td tokens="gig-cell gig-date">Sa, 12.12.2026</td>
+              <td tokens="gig-cell gig-time">19.00 Uhr</td>
             </tr>
             <tr tokens="gig-row">
               <td tokens="gig-cell gig-event">Weihnachtsmarkt am Gendarmenmarkt</td>

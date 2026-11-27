@@ -270,10 +270,6 @@ className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
 {"Weihnachtsmarkt am Gendarmenmarkt"}
-<span
-className={`w-element c7uoxt9 c1eufnsd c2jph5x c1ppsr1o ckrg0rz`}>
-{"Zur Eröffnung des Marktes"}
-</span>
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
@@ -292,6 +288,25 @@ className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca
 className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
+{"Winter- und Weihnachtsmarkt am Tempelhofer Feld"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
+{"Tempelhofer Feld, Berlin"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
+{"Sa, 05.12.2026"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
+{"19.00 Uhr"}
+</td>
+</tr>
+<tr
+className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
 {"Weihnachtsmarkt am Gendarmenmarkt"}
 </td>
 <td
@@ -304,7 +319,45 @@ className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"16.30 Uhr"}
+{"17.00 Uhr"}
+</td>
+</tr>
+<tr
+className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
+{"Winter- und Weihnachtsmarkt am Tempelhofer Feld"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
+{"Tempelhofer Feld, Berlin"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
+{"Sa, 12.12.2026"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
+{"17.00 Uhr"}
+</td>
+</tr>
+<tr
+className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
+{"Singender Weihnachtsmarkt"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
+{"Malzfabrik, Bessemer Str. 2–14, 12103 Berlin"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
+{"Sa, 12.12.2026"}
+</td>
+<td
+className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
+{"19.00 Uhr"}
 </td>
 </tr>
 <tr
