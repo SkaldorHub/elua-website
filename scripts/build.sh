@@ -12,6 +12,14 @@ npx --yes webstudio@0.298.0 build --template ssg
 sed -i.bak 's|export default defineConfig({|export default defineConfig({\n  base: process.env.BASE_PATH ?? "/",|' vite.config.ts
 rm -f vite.config.ts.bak
 
+# Termine aus data/termine-oeffentlich.json in die Vorlagezeilen der Startseite einsetzen (scripts/termine.py).
+# Der Eingriff passiert vor dem Vite-Build, damit Server-HTML und Client-Code (Hydration) gleich sind.
+PY=python3; "$PY" -c "" 2>/dev/null || PY=python
+SEITE=app/__generated__/_index.tsx
+cp "$SEITE" "$SEITE.vorlage"
+trap 'mv -f "$SEITE.vorlage" "$SEITE" 2>/dev/null || true' EXIT
+"$PY" scripts/termine.py website "$SEITE"
+
 [ -d node_modules ] || npm ci
 npm run build
 

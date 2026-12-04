@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Täglich neu bauen, damit vergangene Termine automatisch unter "Vergangene Konzerte" wandern
+  schedule:
+    - cron: "15 3 * * *"
 
 permissions: {}
 

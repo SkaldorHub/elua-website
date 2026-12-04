@@ -269,133 +269,23 @@ className={`w-element`}>
 className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Weihnachtsmarkt am Gendarmenmarkt"}
+{"{{anlass}}"}
+<span
+className={`w-element c7uoxt9 c1eufnsd c2jph5x c1ppsr1o ckrg0rz`}>
+{"{{notiz}}"}
+</span>
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Gendarmenmarkt, Berlin"}
+{"{{ort}}"}
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Mo, 30.11.2026"}
+{"{{datum}}"}
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"17.30 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Winter- und Weihnachtsmarkt am Tempelhofer Feld"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Tempelhofer Feld, Berlin"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 05.12.2026"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"19.00 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Weihnachtsmarkt am Gendarmenmarkt"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Gendarmenmarkt, Berlin"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Mo, 07.12.2026"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"17.00 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Winter- und Weihnachtsmarkt am Tempelhofer Feld"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Tempelhofer Feld, Berlin"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 12.12.2026"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"17.00 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Singender Weihnachtsmarkt"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Malzfabrik, Bessemer Str. 2–14, 12103 Berlin"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 12.12.2026"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"19.00 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Weihnachtsmarkt am Gendarmenmarkt"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Gendarmenmarkt, Berlin"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Mo, 14.12.2026"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"17.00 Uhr"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Symposium für Kinder- und Jugendstimme"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"HfM Mendelssohn-Bartholdy, Leipzig"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 27.02.2027"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv cad4b79 ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 ck2bhtp`}>
-{"20.00 Uhr"}
+{"{{beginn}}"}
 </td>
 </tr>
 </tbody>
@@ -436,87 +326,19 @@ className={`w-element`}>
 className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Kultur in der Natur – Open Air am Pfingstberg"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Belvedere am Pfingstberg, Potsdam"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 03.10.2026"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Erntedankfest"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Diakonie Johannesstift, Berlin-Spandau"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"So, 27.09.2026"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Konzert in Prag"}
+{"{{anlass}}"}
 <span
 className={`w-element c7uoxt9 c1eufnsd c2jph5x c1ppsr1o ckrg0rz`}>
-{"Mit dem tschechischen Kammerchor Slunovrat"}
+{"{{notiz}}"}
 </span>
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Tschechisches Museum für Musik (České muzeum hudby), Prag"}
+{"{{ort}}"}
 </td>
 <td
 className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 16.05.2026"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"Vocaal Vuurwerk – Benefizkonzert"}
-<span
-className={`w-element c7uoxt9 c1eufnsd c2jph5x c1ppsr1o ckrg0rz`}>
-{"Mit dem belgischen Jugendchor Waelrant"}
-</span>
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"CC De Klap, Deurne (Antwerpen, Belgien)"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Sa, 09.05.2026"}
-</td>
-</tr>
-<tr
-className={`w-element c17f5roo cheohg1 c1rtscy7 c131kzr9 c1o0alr9 c1odbl9s`}>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 c1ln6udm c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1 c18igsov`}>
-{"A-cappella-Konzert – Falkenseer Musikfestival 2026"}
-<span
-className={`w-element c7uoxt9 c1eufnsd c2jph5x c1ppsr1o ckrg0rz`}>
-{"Solokonzert"}
-</span>
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cad4b79 c1kcc2qe c131kzr9 c83jdut c1odbl9s cheohg1`}>
-{"Falkenhagener Kirche, Falkensee (Brandenburg)"}
-</td>
-<td
-className={`w-element cnqoo7n c1oxwlyr cab5kc8 c8if3ao c15bj64 cxmkiv ca5s87o c1kcc2qe c131kzr9 c83jdut c1odbl9s cgibiy1 cbr74bv ck2bhtp`}>
-{"Fr, 24.04.2026"}
+{"{{datum}}"}
 </td>
 </tr>
 </tbody>

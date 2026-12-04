@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Vorlage für den internen Terminkalender. Daten kommen aus intern/termine.json (nur lokal), siehe docs/intern.md. -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elua intern: Termine</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<style>
+  :root { --ink: #14122b; --muted: #5b5a70; --line: #ecebf4; --accent: #4f46e5; --tint: #f4f3fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--tint); color: var(--ink); font: 1.0625rem/1.6 ui-sans-serif, system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  header { background: #fff; border-bottom: 1px solid #e7e6f0; padding: 1rem 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  header img { height: 2.25rem; width: auto; display: block; }
+  header span { color: var(--muted); font-size: .95rem; }
+  main { max-width: 76rem; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.2rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; margin: 0 0 .5rem; padding-left: 1rem; border-left: 4px solid var(--accent); }
+  .intro { color: var(--muted); margin: 0 0 2rem; }
+  .card { background: #fff; border: 1px solid #e7e6f0; border-top: 4px solid var(--accent); border-radius: 1.25rem; padding: 1.5rem 2rem; box-shadow: 0 20px 40px -24px rgba(20,18,43,.25); overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 0 1.25rem .75rem 0; border-bottom: 2px solid #e7e6f0; white-space: nowrap; }
+  td { padding: 1rem 1.25rem 1rem 0; border-top: 1px solid var(--line); vertical-align: top; }
+  .date, .meet, .time { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .meet { font-weight: 700; }
+  .time, .place { color: var(--muted); }
+  .event { font-weight: 700; }
+  td.leer { font-weight: 400; color: #b5b4c6; }
+  .note { display: block; font-weight: 400; font-size: .85rem; color: var(--accent); margin-top: .15rem; }
+  .badge { display: inline-block; font-size: .78rem; font-weight: 700; padding: .15rem .6rem; border-radius: 999px; white-space: nowrap; }
+  .fest { background: #e3f5ea; color: #1d6b3a; }
+  .planung { background: #fff1d6; color: #8a5a00; }
+  .art { display: inline-block; font-size: .78rem; font-weight: 700; padding: .1rem .55rem; border-radius: 999px; border: 1px solid #d9d8e6; color: var(--muted); white-space: nowrap; }
+  .oeffentlich { border-color: #c9ccff; color: var(--accent); }
+  .stand { margin: 1.5rem 0 0; font-size: .85rem; color: var(--muted); }
+  @media (max-width: 48rem) {
+    main { padding: 2rem 1rem 3rem; }
+    .card { padding: .5rem 1.25rem; }
+    thead { display: none; }
+    tr { display: block; padding: 1rem 0; border-top: 1px solid var(--line); }
+    tbody tr:first-child { border-top: 0; }
+    td { display: block; border: 0; padding: 0 0 .15rem; }
+    td.date { font-weight: 700; }
+    td.meet, td.time { display: inline-block; margin-right: 1rem; font-weight: 400; }
+    td.meet::before { content: "Treffen "; color: var(--muted); }
+    td.time::before { content: "Beginn "; }
+    td.leer { display: none !important; }
+    td.kind, td.status { display: inline-block; padding-top: .4rem; margin-right: .4rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="/elua-logo.svg" alt="Elua" width="900" height="445"></a>
+  <span>Interner Bereich</span>
+</header>
+<main>
+  <h1>Termine</h1>
+  <p class="intro">Feste und geplante Auftritte. Termine „in Planung“ sind noch nicht sicher, bitte trotzdem schon freihalten.</p>
+  <div class="card">
+    <table>
+      <thead>
+        <tr><th>Datum</th><th>Treffen</th><th>Beginn</th><th>Anlass</th><th>Ort</th><th>Art</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+<!--ZEILEN-->
+      </tbody>
+    </table>
+  </div>
+  <p class="stand">Stand: <!--STAND--></p>
+</main>
+</body>
+</html>

@@ -16,7 +16,7 @@ flowchart LR
     E -.->|später: A/AAAA/CNAME| F[Eigene Domain bei IONOS]
 ```
 
-Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Eine Änderung im Cloud-Editor geht erst nach `sync`, Commit und Push live. Umgekehrt muss jede Änderung im Repo sofort per `import` in die Cloud, die Cloud-Version ist immer auf dem Stand von `main` zu halten (siehe [workflow.md](docs/workflow.md)).
+Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Termine kommen nicht aus der Cloud, sondern aus `data/termine-oeffentlich.json` (siehe [intern.md](docs/intern.md)). Eine Änderung im Cloud-Editor geht erst nach `sync`, Commit und Push live. Umgekehrt muss jede Änderung im Repo sofort per `import` in die Cloud, die Cloud-Version ist immer auf dem Stand von `main` zu halten (siehe [workflow.md](docs/workflow.md)).
 
 ## Verzeichnisse
 
@@ -29,7 +29,7 @@ Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Eine Änder
 | `design/` | Layout-Quellen (`home.jsx`, `impressum.jsx`) und alle Design-Tokens (`tokens.json`) | ja |
 | `scripts/build.sh` | Build, identisch lokal und in CI | ja |
 | `scripts/apply-design.py` | Spielt `design/` in einen lokalen Webstudio-Builder ein (siehe selfhost-editing.md) | ja |
-| `scripts/intern.sh`, `intern/` | Passwortgeschützter Terminkalender unter `/intern/` (Quelle nur lokal, siehe [intern.md](docs/intern.md)) | ja |
+| `scripts/termine.py`, `scripts/intern.sh`, `intern/`, `data/` | Termine: eine lokale Stammdatei für Website-Tabellen und den passwortgeschützten Kalender unter `/intern/` (siehe [intern.md](docs/intern.md)) | ja |
 | `.github/workflows/deploy.yml` | CI: build, deploy | ja |
 | `docs/` | Diese Dokumentation | ja |
 | `notes/` | Lokale Notizen, per `.gitignore` nicht im Git | lokal |
@@ -38,7 +38,7 @@ Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Eine Änder
 
 - [docs/setup.md](docs/setup.md): Einrichtung für neue Mitarbeitende
 - [docs/workflow.md](docs/workflow.md): Alltag, Deploy, Rollback
-- [docs/intern.md](docs/intern.md): Interner Terminkalender mit Passwort
+- [docs/intern.md](docs/intern.md): Termine pflegen, interner Kalender mit Passwort
 - [docs/content.md](docs/content.md): Inhaltsregeln, Platzhalter, Impressum und Datenschutz
 - [docs/selfhost-editing.md](docs/selfhost-editing.md): Automatisiertes Bearbeiten über einen lokalen Webstudio-Builder (fortgeschritten)
 - [docs/troubleshooting.md](docs/troubleshooting.md): Fehlerbilder und Lösungen
