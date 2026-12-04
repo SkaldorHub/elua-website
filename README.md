@@ -29,6 +29,7 @@ Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Eine Änder
 | `design/` | Layout-Quellen (`home.jsx`, `impressum.jsx`) und alle Design-Tokens (`tokens.json`) | ja |
 | `scripts/build.sh` | Build, identisch lokal und in CI | ja |
 | `scripts/apply-design.py` | Spielt `design/` in einen lokalen Webstudio-Builder ein (siehe selfhost-editing.md) | ja |
+| `scripts/intern.sh`, `intern/` | Passwortgeschützter Terminkalender unter `/intern/` (Quelle nur lokal, siehe [intern.md](docs/intern.md)) | ja |
 | `.github/workflows/deploy.yml` | CI: build, deploy | ja |
 | `docs/` | Diese Dokumentation | ja |
 | `notes/` | Lokale Notizen, per `.gitignore` nicht im Git | lokal |
@@ -37,6 +38,7 @@ Wichtig: Der CI-Lauf baut **nur aus dem Repo**, nicht aus der Cloud. Eine Änder
 
 - [docs/setup.md](docs/setup.md): Einrichtung für neue Mitarbeitende
 - [docs/workflow.md](docs/workflow.md): Alltag, Deploy, Rollback
+- [docs/intern.md](docs/intern.md): Interner Terminkalender mit Passwort
 - [docs/content.md](docs/content.md): Inhaltsregeln, Platzhalter, Impressum und Datenschutz
 - [docs/selfhost-editing.md](docs/selfhost-editing.md): Automatisiertes Bearbeiten über einen lokalen Webstudio-Builder (fortgeschritten)
 - [docs/troubleshooting.md](docs/troubleshooting.md): Fehlerbilder und Lösungen
